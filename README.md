@@ -20,6 +20,7 @@
 <!-- BLOG-POST-LIST:START -->
 | Date | Post |
 |---|---|
+| 2026-12-05 | [Agentic Testing: e2e explore](https://www.awesome-testing.com/2026/12/scripted-tests-vs-ai-exploration) |
 | 2026-11-21 | [Chaos Engineering for Agents: Breaking the System on Purpose](https://www.awesome-testing.com/2026/11/chaos-engineering-for-agents) |
 | 2026-11-14 | [Agent Gardening and Nike Prompting](https://www.awesome-testing.com/2026/11/agent-gardening-and-nike-prompting) |
 | 2026-11-11 | [Jev, Clef and the Economics of AI Decisions](https://www.awesome-testing.com/2026/11/jev-clef-and-the-economics-of-ai-decisions) |
@@ -29,7 +30,6 @@
 | 2026-09-13 | [Understanding Computer Use](https://www.awesome-testing.com/2026/09/computer-use) |
 | 2026-08-02 | [Mutation Testing for Agent-Written Code](https://www.awesome-testing.com/2026/08/mutation-testing-for-agent-written-code) |
 | 2026-07-26 | [Voice Interface for AI Discovery and Learning](https://www.awesome-testing.com/2026/07/voice-interface-for-ai-discovery-and-learning) |
-| 2026-07-21 | [Self-Healing Tests with AI: Triage Before Repair](https://www.awesome-testing.com/2026/07/self-healing-tests-with-ai) |
 <!-- BLOG-POST-LIST:END -->
 
 ---

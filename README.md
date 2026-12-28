@@ -15,6 +15,28 @@
 - Agentic coding and testing
 - Practical testing strategies for modern engineering teams
 
+## Featured projects
+
+My own projects, not connected with my employer. Screenshots are on [awesome-testing.com/projects](https://www.awesome-testing.com/projects).
+
+### For testers
+
+| Project | What it is |
+|---|---|
+| [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) | A shop made of several services that runs locally in Docker, used in my workshops. Comes with a [reference Playwright suite](https://github.com/slawekradzyminski/awesome-localstack-e2e-tests) |
+| [Agentic e2e demo](https://github.com/slawekradzyminski/tests-e2e) | 302 Playwright scenarios moved to AI actions and assertions, with measured costs and planted faults |
+| [Awesome Testing Skills](https://github.com/slawekradzyminski/awesome-testing-skills) | Agent skills for exploratory testing of APIs and UIs, with a benchmark |
+| [AI Systems Wiki](https://www.awesome-testing.com/ai-learning-lab) | Free, source-linked notes on AI, agents and testing |
+
+### Products and open source
+
+| Project | What it is |
+|---|---|
+| [Waitcher](https://waitcher.dev) | Production checks kept next to your code: HTTP, TLS, heartbeats, API and browser scripts |
+| [VividQR](https://www.vividqr.app) | Editable QR codes and print-ready materials. Its open source CLI, [qrcheck](https://github.com/vividqr/qrcheck), checks QR codes in images, PDFs and videos |
+| [Radarek](https://radarek.pl) | One map of public warnings in Poland, in Polish. [Open source](https://github.com/slawekradzyminski/radarek), importer in Rust |
+| [Leaf Arcade](https://leafarcade.com) | Free browser games, no account needed |
+
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
